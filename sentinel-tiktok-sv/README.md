@@ -4,7 +4,11 @@
 |---|---|
 | `sentinel_sv_A.mp4` | **Main version.** Hook: *"FBI varnar: …"* · 15.1 s |
 | `sentinel_sv_B.mp4` | A/B version. Hook: *"Det här är mitt kontrollrum …"* · 14.6 s |
-| `sentinel_sv_cover.png` | Cover 1080×1920. All text sits inside the 3:4 crop the profile grid shows. |
+| `sentinel_sv_cover.png` | **Cover (recommended).** The helmet with "Jag har handen på nödbromsen." Nothing on it ties the FBI warning to the helmet. |
+| `sentinel_sv_cover_helmet_fbi.png` | Same helmet, headline "FBI varnar för ett AI-vapen." Stronger hook, but placed over the helmet it can read as the FBI warning about Sentinel. |
+| `sentinel_sv_cover_stop.png` | Alternative using the STOP shot. |
+
+All covers are 1080×1920 with the text inside the 3:4 crop the profile grid shows.
 
 Both videos are 1080×1920, 30 fps, H.264 High (yuv420p, BT.709, about 20 Mbit/s), with AAC 320 kbit/s 48 kHz audio. Loudness is −14 LUFS integrated, −1 dBTP. There are no watermarks. All imagery comes from your original teaser plus the FBI's own PDF.
 
